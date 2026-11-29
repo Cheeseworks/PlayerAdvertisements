@@ -1,5 +1,5 @@
 # v1.4.2 
-- Ported to Geometry Dash version `2.209`
+- Ported to Geometry Dash version `2.2091`
   - Bumped Geode loader support to `v6.0.0`
 
 # v1.4.1 
