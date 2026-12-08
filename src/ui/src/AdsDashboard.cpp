@@ -445,7 +445,7 @@ bool AdsDashboard::init() {
             auto req = cw::request::base();
 
             async::spawn(
-                req.get("https://ads.cheeseworks.gay/api/announcement"),
+                req.get("/announcement"_api),
                 [btn = WeakRef(sender), btnLoad = WeakRef(announcementBtnLoading)](web::WebResponse res) {
                     if (auto b = btn.lock()) {
                         if (res.error()) {

@@ -112,7 +112,7 @@ void fetch::getBadge(int id, CopyableFunction<void(Result<AdBadge>)>&& callback,
                    .param("id", id);
 
     async::spawn(
-        req.get("https://ads.cheeseworks.gay/api/badge"),
+        req.get("/badge"_api),
         [cb = std::move(callback)](web::WebResponse res) {
             auto const fallback = [&cb](std::string err) {
                 log::error("{}", err);

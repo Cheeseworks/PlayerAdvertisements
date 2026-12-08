@@ -162,7 +162,7 @@ void Advertisement::handleAdResponse(web::WebResponse const& res) {
                                        .bodyJSON(viewBody);
 
                 async::spawn(
-                    viewRequest.post("https://ads.cheeseworks.gay/api/view"),
+                    viewRequest.post("/view"_api),
                     [self](web::WebResponse res) {
                         if (auto s = self.lock()) {
                             if (res.error()) return log::error("View failed with code {} for ad_id={}, user_id={}: {}", res.code(), s->m_impl->ad.getID(), s->m_impl->ad.getUser(), res.errorMessage());
@@ -366,7 +366,7 @@ void Advertisement::loadRandom() {
     request.param("type", static_cast<uint8_t>(m_impl->type));
 
     async::spawn(
-        request.get("https://ads.cheeseworks.gay/api/ad"),
+        request.get("/ad"_api),
         [self = WeakRef(this)](web::WebResponse res) {
             if (auto s = self.lock()) s->handleAdResponse(res);
         }

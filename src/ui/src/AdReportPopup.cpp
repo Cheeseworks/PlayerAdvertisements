@@ -127,7 +127,7 @@ void AdReportPopup::onSubmitButton(Button* sender, LoadingSpinner* spinner) {
                                      .bodyJSON(body);
 
                 async::spawn(
-                    reportReq.post("https://ads.cheeseworks.gay/api/report"),
+                    reportReq.post("/report"_api),
                     [self, upopup, btn, btnLoad](web::WebResponse res) {
                         if (auto s = self.lock()) {
                             if (res.ok()) {

@@ -295,7 +295,7 @@ bool AdPreview::init(Ad ad, bool count) {
             auto req = cw::request::base();
 
             m_impl->announceTask.spawn(
-                req.get("https://ads.cheeseworks.gay/api/announcement"),
+                req.get("/announcement"_api),
                 [btn = WeakRef(sender), btnLoad = WeakRef(announcementBtnLoading)](web::WebResponse res) {
                     if (auto b = btn.lock()) {
                         if (res.error()) {
@@ -519,7 +519,7 @@ void AdPreview::registerClick() {
                 clickRequest.bodyJSON(clickBody);
 
                 s->m_impl->clickTask.spawn(
-                    clickRequest.post("https://ads.cheeseworks.gay/api/click"),
+                    clickRequest.post("/click"_api),
                     [self](web::WebResponse res) {
                         if (auto s = self.lock()) {
                             if (res.ok()) {

@@ -40,7 +40,7 @@ namespace cw::ads {
 
 // $on_game(ModsLoaded) {
 //     async::spawn(
-//         cw::request::base().get("https://ads.cheeseworks.gay/api/badges"),
+//         cw::request::base().get("/badges"_api),
 //         [](web::WebResponse res) {
 //             if (res.error()) return log::error("{}", res.errorMessage());
 
