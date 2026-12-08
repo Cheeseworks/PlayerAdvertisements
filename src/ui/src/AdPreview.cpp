@@ -85,7 +85,7 @@ void AdPreview::setupMetaLabels(AdLevelMetadata const& data) {
 
     m_impl->levelIDLabel = Button::createWithLabel(
         levelIDStr,
-        "chatFont.fnt",
+        cw::font::chat,
         [id = cw::fmtNum(data.id)](auto) {
             utils::clipboard::write(id);
             Notification::create("Copied to clipboard", NotificationIcon::Success)->show();

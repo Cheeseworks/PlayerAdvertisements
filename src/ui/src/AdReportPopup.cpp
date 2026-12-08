@@ -37,15 +37,15 @@ bool AdReportPopup::init(Ad ad) {
     setTitle("Report this ad?");
     setCloseButtonSpr(CircleButtonSprite::createWithSpriteFrameName("close.png"_gode, 0.875f, CircleBaseColor::DarkAqua, CircleBaseSize::Small));
 
-    m_impl->descInput = TextInput::create(260.0f, "Report Reason...", "chatFont.fnt");
+    m_impl->descInput = TextInput::create(260.0f, "Report Reason...", cw::font::chat);
     m_impl->descInput->setID("description-input");
-    m_impl->descInput->setPosition({ m_mainLayer->getScaledContentWidth() / 2, m_mainLayer->getScaledContentHeight() - 50 });
+    m_impl->descInput->setPosition({ m_mainLayer->getScaledContentWidth() / 2.0f, m_mainLayer->getScaledContentHeight() - 50.0f });
 
     if (!m_impl->description.empty()) m_impl->descInput->setString(m_impl->description);
 
     m_mainLayer->addChild(m_impl->descInput);
 
-    auto submitButtonSprite = ButtonSprite::create("Submit Report", 0, false, cw::font::gold, "GE_button_05.png", 0.0f, 1.0f);
+    auto submitButtonSprite = ButtonSprite::create("Submit Report", 0, false, cw::font::gold, "GE_button_05.png"_gode, 0.0f, 1.0f);
 
     auto submitSpinner = LoadingSpinner::create(submitButtonSprite->getScaledContentHeight());
     submitSpinner->setVisible(false);

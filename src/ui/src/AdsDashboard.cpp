@@ -117,7 +117,7 @@ bool AdsDashboardCell::init(Ad ad, bool managed, bool pending, float width) {
 
     addChildAtPosition(clickCountLabel, Anchor::Center, { 0.0f, -5.0f });
 
-    auto adTypeLabel = Label::create(str::getStringForAdType(m_ad.getType()), "chatFont.fnt");
+    auto adTypeLabel = Label::create(str::getStringForAdType(m_ad.getType()), cw::font::chat);
     adTypeLabel->setID("ad-type-label");
     adTypeLabel->setScale(0.5f);
     adTypeLabel->setOpacity(125);
@@ -212,7 +212,7 @@ bool AdsDashboardRecent::init(CCSize const& size) {
 
     auto ads = AdsDirector::get();
 
-    auto countLabel = Label::create(fmt::format("{} Ads", ads->getViewedAds().size()), "chatFont.fnt");
+    auto countLabel = Label::create(fmt::format("{} Ads", ads->getViewedAds().size()), cw::font::chat);
     countLabel->setID("ad-count-label");
     countLabel->setScale(0.625f);
     countLabel->setOpacity(200);
@@ -326,7 +326,7 @@ bool AdsDashboard::init() {
 
     addChildAtPosition(title, Anchor::Top, { 0.0f, -1.0f * (title->getScaledContentHeight() * 0.875f) }, false);
 
-    auto version = Label::create(Mod::get()->getVersion().toVString(), "chatFont.fnt");
+    auto version = Label::create(Mod::get()->getVersion().toVString(), cw::font::chat);
     version->setID("version-label");
     version->setScale(0.5f);
     version->setAlignment(Label::Alignment::Center);
