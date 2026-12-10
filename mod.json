@@ -47,6 +47,10 @@
         }
     },
     "settings": {
+        "kofi": {
+            "type": "custom:kofi",
+            "name": " "
+        },
         "scene-protection": {
             "type": "bool",
             "name": "Disable Scene Limit Protection",

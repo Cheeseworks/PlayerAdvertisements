@@ -105,3 +105,7 @@ Advertisement* nodes::placeAd(CCNode* to, std::optional<std::string> id, AdType 
 Advertisement* nodes::placeAd(cocos2d::CCNode* to, AdType type, geode::Anchor anchor, cocos2d::CCPoint const& offset) {
     return placeAd(to, std::nullopt, type, anchor, offset);
 }
+
+$on_mod(Loaded) {
+    (void)Mod::get()->registerCustomSettingType("kofi", &cw::KofiSettingV3::parse);
+}
