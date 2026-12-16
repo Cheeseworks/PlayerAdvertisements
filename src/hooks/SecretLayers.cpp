@@ -1,4 +1,3 @@
-#ifndef GEODE_IS_IOS
 #include <cw.h>
 
 #include <rhatt/prelude.h>
@@ -212,4 +211,3 @@ class $modify(AdsSecretLayer3, SecretLayer3) {
 };
 
 PLAYERADS_HOOK_LISTENER(THIS_HOOK_ID);
-#endif

@@ -102,7 +102,7 @@ Advertisement* nodes::placeAd(CCNode* to, std::optional<std::string> id, AdType 
     return nullptr;
 }
 
-Advertisement* nodes::placeAd(cocos2d::CCNode* to, AdType type, geode::Anchor anchor, cocos2d::CCPoint const& offset) {
+Advertisement* nodes::placeAd(CCNode* to, AdType type, Anchor anchor, CCPoint const& offset) {
     return placeAd(to, std::nullopt, type, anchor, offset);
 }
 

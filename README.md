@@ -10,10 +10,7 @@
 </div>
 
 ## About
-This mod serves as **the place for people to share their levels**! Promote your hard work, or find some strange levels you wouldn't have known about otherwise!
-
-> [!NOTE]
-> *This is an **online** mod. **Check [status.cheeseworks.gay](https://status.cheeseworks.gay/)** before reporting any connectivity issues!*
+This mod serves as **THE place for people to share their levels**! Promote your hard work, or find some unique levels you wouldn't have known about otherwise!
 
 ---
 

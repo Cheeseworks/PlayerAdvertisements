@@ -8,13 +8,13 @@
     },
     "id": "cheeseworks.ads",
     "name": "Player Advertisements",
-    "version": "1.4.2-beta.3",
+    "version": "1.4.2",
     "developers": [
         "Cheeseworks"
     ],
     "description": "Community-led exposure platform for levels!",
     "dependencies": {
-        "geode.node-ids": ">=1.24.0-beta.1",
+        "geode.node-ids": ">=1.24.0",
         "prevter.imageplus": ">=1.2.0",
         "dankmeme.argon": ">=2.0.0-beta.1"
     },
@@ -48,8 +48,7 @@
     },
     "settings": {
         "kofi": {
-            "type": "custom:kofi",
-            "name": " "
+            "type": "custom:kofi"
         },
         "scene-protection": {
             "type": "bool",

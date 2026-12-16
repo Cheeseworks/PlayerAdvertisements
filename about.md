@@ -3,12 +3,12 @@
 
 <cd>by [Cheeseworks](user:6408873)!</c>
 
+![🌐](frame:geode.loader/homepage.png?scale=0.375) <cl>This is an **online** mod. **Check [status.cheeseworks.gay](https://status.cheeseworks.gay/)** before reporting any connectivity issues!</c>
+
 ---
 
 ## About
-This mod serves as **the place for people to share their levels**! Promote your hard work, or find some strange levels you wouldn't have known about otherwise!
-
-> ![ℹ️](frame:GJ_infoIcon_001.png?scale=0.5) <cj>*This is an **online** mod. **Check [status.cheeseworks.gay](https://status.cheeseworks.gay/)** before reporting any connectivity issues!*</c>
+This mod serves as **THE place for people to share their levels**! Promote your hard work, or find some unique levels you wouldn't have known about otherwise!
 
 ---
 

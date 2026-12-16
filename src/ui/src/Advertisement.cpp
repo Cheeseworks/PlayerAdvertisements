@@ -187,7 +187,8 @@ void Advertisement::handleAdResponse(web::WebResponse const& res) {
 #ifdef CW_TESTING
         log::debug("Loading ad image from URL: {}", m_impl->ad.getImage());
 #endif
-        m_impl->adSprite->load(utils::string::replace(m_impl->ad.getImage(), "arcticwoof.xyz", "cheeseworks.gay"), [this](cw::WebSprite::LoadResult res) {
+
+        m_impl->adSprite->load(m_impl->ad.getImage(), [this](cw::WebSprite::LoadResult res) {
             if (res.isErr()) {
                 log::error("Failed to load ad image: {}", res.unwrapErr());
 
