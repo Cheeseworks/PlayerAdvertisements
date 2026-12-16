@@ -26,6 +26,8 @@ jobs:
             - uses: geode-sdk/build-geode-mod-docker@main
               with:
                   target: ${{ matrix.config.target }}
+                  bindings: "Cheeseworks/bindings"
+                  bindings-ref: "sl-onsubmit"
                   upload: true
                   export-debug: true
                   build-config: ${{ matrix.config.target == 'win' && 'RelWithDebInfo' || 'Release' }}
