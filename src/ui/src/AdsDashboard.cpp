@@ -86,7 +86,7 @@ bool AdsDashboardCell::init(Ad ad, bool managed, bool pending, float width) {
     img->setAnchorPoint(cw::anchor::center);
 
     imgClipper->addChildAtPosition(img, Anchor::Center, { imgContainer->getPositionX(), 7.5f }, false);
-    img->load(m_ad.getImage(), [type = m_ad.getType(), img, imgClipper](cw::WebSprite::LoadResult res) {
+    img->load(m_ad.getImage(), [type = m_ad.getType(), img, imgClipper](Result<> res) {
         if (res.isErr()) {
             log::error("Failed to load ad thumbnail: {}", std::move(res).unwrapErr());
             return;

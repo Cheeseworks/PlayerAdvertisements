@@ -14,9 +14,10 @@
     ],
     "description": "Community-led exposure platform for levels!",
     "dependencies": {
+        "cheeseworks.api": ">=1.0.0",
         "geode.node-ids": ">=1.24.0",
         "prevter.imageplus": ">=1.2.0",
-        "dankmeme.argon": ">=2.0.0-beta.1"
+        "dankmeme.argon": ">=2.0.0"
     },
     "links": {
         "source": "https://github.com/Cheeseworks/PlayerAdvertisements",

@@ -245,7 +245,7 @@ bool AdPreview::init(Ad ad, bool count) {
     auto thumbnail = cw::WebSprite::create(thumbnailContainer->getScaledContentSize(), false);
     thumbnailContainer->addChildAtPosition(thumbnail, Anchor::Center);
 
-    thumbnail->load(fmt::format("https://levelthumbs.prevter.me/thumbnail/{}/medium", m_impl->ad.getLevel()), [container = WeakRef(thumbnailContainer), t = thumbnail](cw::WebSprite::LoadResult res) {
+    thumbnail->load(fmt::format("https://levelthumbs.prevter.me/thumbnail/{}/medium", m_impl->ad.getLevel()), [container = WeakRef(thumbnailContainer), t = thumbnail](Result<> res) {
         if (res.isOk()) {
             if (auto c = container.lock()) cue::rescaleToMatch(t, c->getScaledContentWidth() * 1.5f);
             t->setOpacity(50);
