@@ -351,7 +351,7 @@ bool AdsDashboard::init() {
         {
             {
                 "kofi-btn",
-                "btn_kofi.png"_spr,
+                "btn_kofi.png"_rat,
                 [](auto) {
                     createQuickPopup(
                         "Ko-fi",

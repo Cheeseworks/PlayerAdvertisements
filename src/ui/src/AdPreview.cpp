@@ -388,7 +388,7 @@ bool AdPreview::init(Ad ad, bool count) {
             },
             {
                 "kofi-btn",
-                "btn_kofi.png"_spr,
+                "btn_kofi.png"_rat,
                 [](auto) {
                     createQuickPopup(
                         "Ko-fi",
