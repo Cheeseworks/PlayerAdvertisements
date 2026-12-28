@@ -1,5 +1,6 @@
 # v1.4.3 
 - Integrated [Rat's Library](https://geode-sdk.org/mods/cheeseworks.api) API mod
+- Bug fixes
 
 # v1.4.2 
 - Ported to Geometry Dash version `2.2091`
