@@ -81,12 +81,10 @@ void AdPreview::setupMetaLabels(AdLevelMetadata const& data) {
 
     m_mainLayer->addChildAtPosition(m_impl->levelLabel, Anchor::Top, { 0.0f, -32.5f });
 
-    auto levelIDStr = cw::fmtNum(data.id);
-
     m_impl->levelIDLabel = Button::createWithLabel(
-        levelIDStr,
+        cw::fmtNum(data.id),
         cw::font::chat,
-        [id = std::move(levelIDStr)](auto) {
+        [id = cw::fmtNum(data.id)](auto) {
             utils::clipboard::write(id);
             Notification::create("Copied to clipboard", NotificationIcon::Success)->show();
         }
