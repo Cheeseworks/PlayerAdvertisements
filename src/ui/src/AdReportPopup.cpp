@@ -26,7 +26,7 @@ struct AdReportPopup::Impl final {
 };
 
 AdReportPopup::AdReportPopup() : m_impl(std::make_unique<Impl>()) {}
-AdReportPopup::~AdReportPopup() {}
+AdReportPopup::~AdReportPopup() = default;
 
 bool AdReportPopup::init(Ad ad) {
     m_impl->ad = std::move(ad);

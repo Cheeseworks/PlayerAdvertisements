@@ -62,7 +62,7 @@ struct AdPreview::Impl final {
 };
 
 AdPreview::AdPreview() : m_impl(std::make_unique<Impl>()) {}
-AdPreview::~AdPreview() {}
+AdPreview::~AdPreview() = default;
 
 void AdPreview::setupMetaLabels(AdLevelMetadata const& data) {
     cue::resetNode(m_impl->levelLabel);

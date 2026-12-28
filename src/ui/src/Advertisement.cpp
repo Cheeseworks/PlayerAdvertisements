@@ -66,7 +66,7 @@ struct Advertisement::Impl final {
 };
 
 Advertisement::Advertisement() : m_impl(std::make_unique<Impl>()) {}
-Advertisement::~Advertisement() {}
+Advertisement::~Advertisement() = default;
 
 void Advertisement::reload() {
     removeAllChildren();
