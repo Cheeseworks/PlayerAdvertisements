@@ -76,17 +76,17 @@ void AdPreview::setupMetaLabels(AdLevelMetadata const& data) {
     m_impl->levelLabel->setID("level-name-label");
     m_impl->levelLabel->setAlignment(Label::Alignment::Center);
     m_impl->levelLabel->setLimitLabelWidth(m_mainLayer->getScaledContentWidth() - 1.25f, 0.5f);
-    m_impl->levelLabel->setPosition({ m_mainLayer->getScaledContentWidth() / 2.0f, m_mainLayer->getScaledContentHeight() - 32.5f });
     m_impl->levelLabel->setScale(0.5f);
+    m_impl->levelLabel->setZOrder(1);
 
-    m_mainLayer->addChild(m_impl->levelLabel, 1);
+    m_mainLayer->addChildAtPosition(m_impl->levelLabel, Anchor::Top, { 0.0f, -32.5f });
 
     auto levelIDStr = cw::fmtNum(data.id);
 
     m_impl->levelIDLabel = Button::createWithLabel(
         levelIDStr,
         cw::font::chat,
-        [id = cw::fmtNum(data.id)](auto) {
+        [id = std::move(levelIDStr)](auto) {
             utils::clipboard::write(id);
             Notification::create("Copied to clipboard", NotificationIcon::Success)->show();
         }
@@ -95,15 +95,16 @@ void AdPreview::setupMetaLabels(AdLevelMetadata const& data) {
     m_impl->levelIDLabel->setOpacity(200);
     m_impl->levelIDLabel->setPosition({ m_impl->levelLabel->getPositionX(), m_impl->levelLabel->getPositionY() - 15.0f });
     m_impl->levelIDLabel->setScale(0.625f);
+    m_impl->levelIDLabel->setZOrder(1);
 
-    m_mainLayer->addChild(m_impl->levelIDLabel, 1);
+    m_mainLayer->addChildAtPosition(m_impl->levelIDLabel, Anchor::Top, { 0.0f, -47.5f });
 
     m_impl->diff = GJDifficultySprite::create(data.difficulty, GJDifficultyName::Long);
     m_impl->diff->setID("difficulty-icon");
     m_impl->diff->setPosition({ m_impl->playBtn->getPositionX() - (m_impl->playBtn->getScaledContentWidth() * 0.875f), m_impl->playBtn->getPositionY() });
     m_impl->diff->updateFeatureState(m_impl->getFeatureState(data.rating));
 
-    m_mainLayer->addChild(m_impl->diff, 9);
+    m_mainLayer->addChildAtPosition(m_impl->diff, Anchor::Center, { -(m_impl->playBtn->getScaledContentWidth() * 0.875f), 3.75f });
 }
 
 bool AdPreview::init(Ad ad, bool count) {
